@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.streamlit/secrets.toml
+*.pdf
+!docs/sample_handbook.pdf
+.DS_Store
+.idea/
+.vscode/

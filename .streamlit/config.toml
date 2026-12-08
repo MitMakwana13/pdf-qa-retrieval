@@ -1,0 +1,11 @@
+[server]
+# Streamlit's file watcher walks every imported module; with transformers that
+# triggers optional imports (e.g. torchvision) and floods the log with errors.
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#2563eb"
